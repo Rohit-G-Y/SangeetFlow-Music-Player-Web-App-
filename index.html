@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <title>Music Player</title>
+</head>
+
+<body>
+
+    <div class="main-container">
+        <div class="audio-container">
+            <div class="top-bar">
+                <p>List of Songs
+                <p>
+                    <span class="drop-down-button">
+                        <i class="ri-play-list-line"></i>
+                    </span>
+            </div>
+            <div class="image-container">
+                <div id="mainBgImage"></div>
+                <img src="./images/song_image.jpg" alt="Song_Image" id="audio_image">
+            </div>
+            <div class="bottom-container">
+                <div class="songDetails">
+                    <h2 class="songTitle">Ishq Mera</h2>
+                    <span class="songDescription">Ishq Mera (Feat. Esha Gupta) by Jubin Nautiyal</span>
+                </div>
+                <div class="songTime">
+                    <span class="currentAudioTime">00:00</span>
+                    <span class="totalAudioTime">00:00</span>
+                </div>
+                <input type="range" name="range" id="audioProgress" min="0" max="100" value="0">
+                <div class="button-container">
+                    <button class="previousSongBtn" disabled="true" style="color: #cfcfcf38;">
+                        <i class=" ri-arrow-left-circle-fill"></i>
+                    </button>
+                    <button class="playbtn">
+                        <i class="ri-play-circle-fill"></i>
+                    </button>
+                    <button class="nextSongBtn">
+                        <i class="ri-arrow-right-circle-fill"></i>
+                    </button>
+                    <button id="volumeButton">
+                        <i class="ri-volume-up-line"></i>
+                    </button>
+                    <input type="range" name="range" id="audioVolumeProgress" min="0" max="100" value="100">
+                </div>
+                <div class="audio-bar-container">
+                    <div class="now paused" id="music">
+                        <span class="bar n1"></span>
+                        <span class="bar n2"></span>
+                        <span class="bar n3"></span>
+                        <span class="bar n4"></span>
+                        <span class="bar n5"></span>
+                        <span class="bar n6"></span>
+                        <span class="bar n7"></span>
+                        <span class="bar n8"></span>
+                        <span class="bar n9"></span>
+                        <span class="bar n10"></span>
+                        <span class="bar n11"></span>
+                        <span class="bar n12"></span>
+                        <span class="bar n13"></span>
+                        <span class="bar n14"></span>
+                        <span class="bar n15"></span>
+                        <span class="bar n16"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="song-list">
+                <span class="close-btn"><i class="ri-close-line"></i></span>
+                <div class="song-list-contaienr">
+                    <ul style="width: 100%;" class="song-head-container">
+                        <li class="songs" id="song1">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image.jpg" alt="song1-image" height="40px">
+                                <p>Ishq Mera</p>
+                                <button class="play-btn" id="playbtn1"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song2">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_1.jpg" alt="song1-image" height="40px">
+                                <p>Tum Se Hi</p>
+                                <button class="play-btn" id="playbtn2"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song3">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_2.jpg" alt="song1-image" height="40px">
+                                <p>Qaafirana</p>
+                                <button class="play-btn" id="playbtn3"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song4">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_3.jpg" alt="song1-image" height="40px">
+                                <p>Ajab Si</p>
+                                <button class="play-btn" id="playbtn4"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song5">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_4.jpg" alt="song1-image" height="40px">
+                                <p>Dil Chahta Hai</p>
+                                <button class="play-btn" id="playbtn5"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song6">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_5.jpg" alt="song1-image" height="40px">
+                                <p>Jaane Kyun</p>
+                                <button class="play-btn" id="playbtn6"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song7">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_6.jpg" alt="song1-image" height="40px">
+                                <p>Tere Bin</p>
+                                <button class="play-btn" id="playbtn7"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song8">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_7.jpg" alt="song1-image" height="40px">
+                                <p>Chaudhary</p>
+                                <button class="play-btn" id="playbtn8"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                        <li class="songs" id="song9">
+                            <div class="song-label-cotainer">
+                                <img src="./images/song_image_8.jpg" alt="song1-image" height="40px">
+                                <p>Pal Pal Dil Ke Paas</p>
+                                <button class="play-btn" id="playbtn9"><i class="ri-play-fill"></i></button>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
